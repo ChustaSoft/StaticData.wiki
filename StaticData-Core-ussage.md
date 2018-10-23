@@ -1,5 +1,5 @@
 # **Installation**
-Search ChustaSoft.Common on NuGet public gallery
+Search ChustaSoft.Services.StaticData on NuGet public gallery
 
 
 # **Configuration**
