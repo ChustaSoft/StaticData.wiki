@@ -10,7 +10,7 @@ Target frameworks are:
 * .NET Framework 4.6.1 and above
 
 ## 2. [ChustaSoft.Services.StaticData.AspNet](https://github.com/Xelit3/StaticData/wiki/StaticData-ASPNET-ussage)
-###> ASPNET Core project tool allowing automatic configurations and providing a controller inside
+### > ASPNET Core project tool allowing automatic configurations and providing a controller inside
 
 
 
