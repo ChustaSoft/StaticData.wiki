@@ -21,7 +21,7 @@ Optionally, custom configuration could be provided inside _appsettings.json_, he
   `},`
 
 
-**2. By manual configuration while configuring**
+**2. By manual configuration while registering**
 
 `services.RegisterStaticDataServices(true, "EUR", new List<string> { "GBP", "USD" });`
 
