@@ -4,6 +4,15 @@ Search ChustaSoft.Services.StaticData on NuGet public gallery
 
 # **Configuration**
 ConfigurationBase class on ChustaSoft.Services.StaticData.Base namespace has the default configuration, it is only needed to create one configuration that could be configured, but it is optional. The configurable possibilities are:
+`  
+services.RegisterStaticDataServices(StaticDataConfigurationBuilder.Generate()  
+.AddCurrencyConverterApiKey(testKey)  
+.SetApiPreferably(false)  
+.SetBaseCurrency("EUR")  
+.AddConfiguredCurrency("GBP")  
+.Build();)
+`
+
 
 * **SetCountriesFromApi**(countriesFromApi: bool)
 
@@ -29,6 +38,7 @@ Configuration by default does not configure any currency for data services, but 
 
 
 # **Use**
+**All methods are availaible as Async operations**
 
 There are four different services inside StaticData, all services are internally documented:
 * [ICityService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICityService.cs)
