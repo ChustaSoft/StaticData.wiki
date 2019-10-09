@@ -2,18 +2,6 @@
 Search ChustaSoft.Services.StaticData on NuGet public gallery
 
 
-# **Configuration**
-ConfigurationBase class on ChustaSoft.Services.StaticData.Base namespace has the default configuration, it is only needed to create one configuration that could be configured, but it is optional. The configurable possibilities are:
-`  
-services.RegisterStaticDataServices(StaticDataConfigurationBuilder.Generate()  
-.AddCurrencyConverterApiKey(testKey)  
-.SetApiPreferably(false)  
-.SetBaseCurrency("EUR")  
-.AddConfiguredCurrency("GBP")  
-.Build();)
-`
-
-
 * **SetCountriesFromApi**(countriesFromApi: bool)
 
 Use to set services that could provide data from API or Local repository both, if this parameter is yes, the tool will go to API data to retrieve information instead of local. By default, this property is false
