@@ -1,30 +1,3 @@
-# **Installation**
-Search ChustaSoft.Services.StaticData.AspNet on NuGet public gallery
-
-
-# **Configuration**
-
-There is an extension method class that provides two different ways to configure the tool inside an ASPNET Core project, Startup class must contain one of the following options:
-
-**1. By Automatic configuration**
-
-`services.RegisterStaticDataServices(Configuration);`
-
-In this case, without any additional info inside _appsettings.json_, default configuration will be setted up. Configuration by default does not configure any currency for data services, but it configures USD as base currency to compare requested ExchangeRates on demand
-
-Optionally, custom configuration could be provided inside _appsettings.json_, here is an example:
-
-`"StaticDataConfiguration": {`
-    `"ApiDataPeferably": true,`
-    `"BaseCurrency": "EUR",`
-    `"ConfiguredCurrencies": [ "USD", "GBP" ]`
-  `},`
-
-
-**2. By manual configuration while registering**
-
-`services.RegisterStaticDataServices(true, "EUR", new List<string> { "GBP", "USD" });`
-
 
 # **Use**
 
