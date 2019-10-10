@@ -9,7 +9,7 @@
 
 
 ### Install
-Search ChustaSoft.Services.StaticData.AspNet on NuGet public gallery
+
 * Using NuGet package manager:  
 Search ChustaSoft.Services.StaticData.AspNet
 
