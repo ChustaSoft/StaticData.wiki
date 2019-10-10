@@ -6,12 +6,6 @@ There are four different services inside StaticData, all services are internally
 * [ICurrencyService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICurrencyService.cs)
 * [IExchangeRateService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/IExchangeRateService.cs)
 
-* [ICityService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICityService.cs)
-* [ICountryService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICountryService.cs)
-* [ICurrencyService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICurrencyService.cs)
-* [IExchangeRateService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/IExchangeRateService.cs)
-
-
 # **Using with factory**
 * **SetCountriesFromApi**(countriesFromApi: bool)
 
