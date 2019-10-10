@@ -1,5 +1,11 @@
 # **Regular Use**
 The best and recommended option is injecting the needed service inside the consumer service, those are the provided services, and information about the different methods could be found clicking on each one. Inside, all methods are allowed like sync and async:
+There are four different services inside StaticData, all services are internally documented:
+* [ICityService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICityService.cs)
+* [ICountryService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICountryService.cs)
+* [ICurrencyService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICurrencyService.cs)
+* [IExchangeRateService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/IExchangeRateService.cs)
+
 * [ICityService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICityService.cs)
 * [ICountryService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICountryService.cs)
 * [ICurrencyService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICurrencyService.cs)
@@ -28,16 +34,6 @@ Availaible methods that are considering this are, inside IExchangeRateService:
 
 
 Configuration by default does not configure any currency for data services, but it configures USD as base currency to compare requested ExchangeRates on demand
-
-
-# **Use**
-**All methods are availaible as Async operations**
-
-There are four different services inside StaticData, all services are internally documented:
-* [ICityService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICityService.cs)
-* [ICountryService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICountryService.cs)
-* [ICurrencyService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICurrencyService.cs)
-* [IExchangeRateService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/IExchangeRateService.cs)
 
 
 
