@@ -1,7 +1,12 @@
-# **Installation**
-Search ChustaSoft.Services.StaticData on NuGet public gallery
+# **Regular Use**
+The best and recommended option is injecting the needed service inside the consumer service, those are the provided services, and information about the different methods could be found clicking on each one. Inside, all methods are allowed like sync and async:
+* [ICityService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICityService.cs)
+* [ICountryService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICountryService.cs)
+* [ICurrencyService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/ICurrencyService.cs)
+* [IExchangeRateService](https://github.com/Xelit3/StaticData/blob/master/ChustaSoft.Services.StaticData/Services/IExchangeRateService.cs)
 
 
+# **Using with factory**
 * **SetCountriesFromApi**(countriesFromApi: bool)
 
 Use to set services that could provide data from API or Local repository both, if this parameter is yes, the tool will go to API data to retrieve information instead of local. By default, this property is false
