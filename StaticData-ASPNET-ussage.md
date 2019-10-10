@@ -1,3 +1,14 @@
+# **Installation**
+
+* Using NuGet package manager:  
+Search ChustaSoft.Services.StaticData.AspNet on NuGet public gallery
+
+* By Package Manager console  
+`Install-Package ChustaSoft.StaticData.AspNet -Version 2.0.0`
+
+* By .NET CLI  
+`dotnet add package ChustaSoft.StaticData.AspNet --version 2.0.0`
+
 
 # **Use**
 
